@@ -1,0 +1,23 @@
+{
+    "name": "vibeui",
+    "owner": {
+        "name": "VibeUI",
+        "url": "https://www.vibeui.studio"
+    },
+    "metadata": {
+        "description": "Official VibeUI plugin marketplace — pull production-grade UI templates into your project from any AI IDE.",
+        "version": "1.0.0"
+    },
+    "plugins": [
+        {
+            "name": "vibeui",
+            "source": "./plugins/vibeui",
+            "description": "Search the VibeUI template library and pull full template source (HTML + AI prompt) straight into your project via the /vibeui command.",
+            "version": "1.0.0",
+            "author": { "name": "VibeUI", "url": "https://www.vibeui.studio" },
+            "homepage": "https://www.vibeui.studio",
+            "keywords": ["ui", "templates", "landing-page", "design", "mcp"],
+            "category": "design"
+        }
+    ]
+}
