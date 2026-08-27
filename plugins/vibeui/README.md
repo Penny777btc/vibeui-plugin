@@ -17,10 +17,12 @@ Or interactively: `/plugin marketplace add Penny777btc/vibeui-plugin` then `/plu
 ## Use
 
 ```
-/vibeui dark saas landing page
-/vibeui brutalist portfolio
-/vibeui            # browse everything
+/vibeui:vibeui dark saas landing page
+/vibeui:vibeui brutalist portfolio
+/vibeui:vibeui            # browse everything
 ```
+
+(Plugin commands are namespaced by Claude Code; typing `/vibeui` autocompletes to it.)
 
 The command searches the library, previews results, and pulls the chosen template's full HTML + prompt into your project — either as a standalone `.html` file or rebuilt in your stack.
 
