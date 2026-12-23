@@ -2,7 +2,7 @@
     "mcpServers": {
         "vibeui": {
             "type": "http",
-            "url": "https://www.vibeui.studio/api/mcp",
+            "url": "https://ui.vibetools.ai/api/mcp",
             "headers": {
                 "Authorization": "Bearer ${VIBEUI_API_TOKEN:-}"
             }

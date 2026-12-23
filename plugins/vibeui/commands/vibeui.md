@@ -14,7 +14,7 @@ Follow these steps:
 2. **Present the results** as a short list: name, tags, free vs premium, and the `previewUrl` so the user can eyeball each one in the browser. Ask which template they want unless exactly one is an obvious match for their request.
 
 3. **Fetch it** with `vibeui_get` using the template id.
-   - If the response contains `locked: true`, the template is premium and the current token (or lack of one) doesn't cover it. Relay the upgrade message, and tell the user: get a plan at https://www.vibeui.studio/pricing, create an API token at https://www.vibeui.studio/profile, then expose it as the `VIBEUI_API_TOKEN` environment variable (e.g. in `~/.zshrc`) and restart Claude Code. Offer to pick a free template instead.
+   - If the response contains `locked: true`, the template is premium and the current token (or lack of one) doesn't cover it. Relay the upgrade message, and tell the user: get a plan at https://ui.vibetools.ai/pricing, create an API token at https://ui.vibetools.ai/profile, then expose it as the `VIBEUI_API_TOKEN` environment variable (e.g. in `~/.zshrc`) and restart Claude Code. Offer to pick a free template instead.
 
 4. **Deliver the template.** Ask the user (or infer from their request) which form they want:
    - **Standalone page**: save the `html` to a sensibly named `.html` file in the project (e.g. `vibeui-<name>.html`), or where the user asks.
